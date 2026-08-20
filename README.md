@@ -11,7 +11,7 @@ I enjoy learning by building projects and solving practical problems using Pytho
 * **Languages:** Python, SQL, C
 * **Data Science:** Pandas, NumPy, Matplotlib, Scikit-learn
 * **Web Development:** Flask, Django, HTML, CSS, JavaScript
-* **Tools:** Git, GitHub, PyCharm, Jupyter Notebook, Google Colab
+* **Tools:** Git, GitHub, PyCharm, Jupyter Notebook, Google Colab, Power BI
 
 To build strong practical skills in **Data Science and Machine Learning** and contribute to real-world projects.
 
